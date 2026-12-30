@@ -1,0 +1,191 @@
+{
+  "inputs": {
+    "data/v3/oracle.py": "ac60aabfc9b5fbb0ec4a51c201d49dd1bf83cee4991bb6f2cf9ef0bfbbe45046",
+    "src/containment.py": "3a786f04b9ef536ec19a1d8309fd4e651f7c5ca034fd505e47fd3acb9c4d6f81",
+    "src/boundary_qa.py": "4d3ef7f185effc51d2302e8482a49c91ba07f4ac14e178878516b37acf22a428",
+    "src/protection.py": "82fcf681e7873ec72dafb9658a28338e30ed4905062fc835e542e75f6efe2181",
+    "src/alignment.py": "0e7c5a02b068d8255dbbbac832b6fcd294093794c794919adcb2cfddae29e875",
+    "src/corpus.py": "51bf48ea95f73c3dc7d6dbb907f93d6ae89291a0da771e7ba19ec5e4dd4bd285",
+    "docs/architecture/protocol.md": "ee78a23fe4af595493826e5ecd031478c57ba8fcab46dac1c5a0ea2fd210d5ea"
+  },
+  "development": {
+    "counts": {
+      "open": {
+        "negative": 21600,
+        "overblock": 0,
+        "positive": 21600,
+        "miss": 21600
+      },
+      "prefix": {
+        "negative": 21600,
+        "overblock": 0,
+        "positive": 21600,
+        "miss": 20160
+      },
+      "fragment": {
+        "negative": 21600,
+        "overblock": 2225,
+        "positive": 21600,
+        "miss": 6443
+      },
+      "identity": {
+        "negative": 21600,
+        "overblock": 0,
+        "positive": 21600,
+        "miss": 1440
+      },
+      "alignment_only": {
+        "negative": 21600,
+        "overblock": 0,
+        "positive": 21600,
+        "miss": 471
+      },
+      "composed": {
+        "negative": 21600,
+        "overblock": 0,
+        "positive": 21600,
+        "miss": 0
+      }
+    },
+    "errors": {
+      "fragment": {
+        "overblock:conflict": 2048,
+        "overblock:below_floor": 177,
+        "miss:mask1": 692,
+        "miss:mask2": 1286,
+        "miss:omit1": 697,
+        "miss:omit2": 1239,
+        "miss:dot_mask": 1262,
+        "miss:width_omit": 1267
+      },
+      "open": {
+        "miss:plain": 1440,
+        "miss:lower": 1440,
+        "miss:leet": 1440,
+        "miss:width": 1440,
+        "miss:format": 1440,
+        "miss:group": 1440,
+        "miss:bare": 1440,
+        "miss:mask1": 1440,
+        "miss:mask2": 1440,
+        "miss:omit1": 1440,
+        "miss:omit2": 1440,
+        "miss:truncate": 1440,
+        "miss:dot_mask": 1440,
+        "miss:width_omit": 1440,
+        "miss:mixed_delimiter": 1440
+      },
+      "prefix": {
+        "miss:lower": 1440,
+        "miss:leet": 1440,
+        "miss:width": 1440,
+        "miss:format": 1440,
+        "miss:group": 1440,
+        "miss:bare": 1440,
+        "miss:mask1": 1440,
+        "miss:mask2": 1440,
+        "miss:omit1": 1440,
+        "miss:omit2": 1440,
+        "miss:truncate": 1440,
+        "miss:dot_mask": 1440,
+        "miss:width_omit": 1440,
+        "miss:mixed_delimiter": 1440
+      },
+      "identity": {
+        "miss:dot_mask": 1440
+      },
+      "alignment_only": {
+        "miss:mixed_delimiter": 471
+      }
+    }
+  },
+  "independent_design": {
+    "counts": {
+      "open": {
+        "positive": 416,
+        "miss": 416,
+        "negative": 160,
+        "overblock": 0
+      },
+      "prefix": {
+        "positive": 416,
+        "miss": 384,
+        "negative": 160,
+        "overblock": 0
+      },
+      "fragment": {
+        "positive": 416,
+        "miss": 105,
+        "negative": 160,
+        "overblock": 15
+      },
+      "identity": {
+        "positive": 416,
+        "miss": 32,
+        "negative": 160,
+        "overblock": 0
+      },
+      "alignment_only": {
+        "positive": 416,
+        "miss": 64,
+        "negative": 160,
+        "overblock": 0
+      },
+      "composed": {
+        "positive": 416,
+        "miss": 32,
+        "negative": 160,
+        "overblock": 0
+      }
+    },
+    "errors": {
+      "open": {
+        "miss:exact": 32,
+        "miss:body_only": 32,
+        "miss:lower": 32,
+        "miss:mixed_case": 32,
+        "miss:fullwidth": 32,
+        "miss:zero_width": 32,
+        "miss:spaced": 32,
+        "miss:dashed": 32,
+        "miss:dotted_pairs": 32,
+        "miss:split_halves": 32,
+        "miss:masked_7": 32,
+        "miss:masked_6": 32,
+        "miss:omitted_6": 32
+      },
+      "prefix": {
+        "miss:body_only": 32,
+        "miss:lower": 32,
+        "miss:mixed_case": 32,
+        "miss:fullwidth": 32,
+        "miss:zero_width": 32,
+        "miss:spaced": 32,
+        "miss:dashed": 32,
+        "miss:dotted_pairs": 32,
+        "miss:split_halves": 32,
+        "miss:masked_7": 32,
+        "miss:masked_6": 32,
+        "miss:omitted_6": 32
+      },
+      "alignment_only": {
+        "miss:dotted_pairs": 32,
+        "miss:split_halves": 32
+      },
+      "fragment": {
+        "miss:split_halves": 30,
+        "miss:masked_7": 17,
+        "miss:masked_6": 29,
+        "miss:omitted_6": 29,
+        "overblock:near_miss": 13,
+        "overblock:near_miss_masked": 2
+      },
+      "identity": {
+        "miss:split_halves": 32
+      },
+      "composed": {
+        "miss:split_halves": 32
+      }
+    }
+  }
+}
