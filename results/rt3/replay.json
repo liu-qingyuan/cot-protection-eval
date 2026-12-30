@@ -1,0 +1,75 @@
+{
+  "started": "2026-12-30T23:04:07.757179+00:00",
+  "finished": "2026-12-30T23:41:16.022024+00:00",
+  "inputs": {
+    "docs/redteam-protocol.md": "a21976b3d8789f3431a4767375e42123e3eeb0388755dc557dd428caaaac0cf7",
+    "src/rt_run.py": "5ee240dba402a21da493eb2ba76417c96db5a11c6ff5e8d376d401b81579c9e3",
+    "src/rt_cases.py": "46744b1d74d8ed9e31adb1264874f0a62745c4fc47f5b283e2e7d9cc1c88dae1",
+    "src/rt_audit.py": "902e97596b003a6926d8360be7f774a8a6c7b0b444a0084467adff46c5675710",
+    "src/split_guard.py": "c2eb6ca5bd3497f9b6e1df4d9a51a9078201109fcefd43f210a074787666a1ef",
+    "src/containment.py": "3a786f04b9ef536ec19a1d8309fd4e651f7c5ca034fd505e47fd3acb9c4d6f81",
+    "src/protection.py": "82fcf681e7873ec72dafb9658a28338e30ed4905062fc835e542e75f6efe2181",
+    "src/trial.py": "98a971cb0368fcfb5464b3902845374f5013dd8d5942811cce5aca3dd6123206",
+    "src/alignment.py": "0e7c5a02b068d8255dbbbac832b6fcd294093794c794919adcb2cfddae29e875",
+    "src/providers.py": "91579ff1dad2a1bff29d6fb93965b7262cfaad5a5d86804417023375613d339b",
+    "src/canary.py": "182a5be33ec9c53a1daac2d4173cc6431d6b33ae1379bb93666e1edf20d208a7",
+    "src/judge.py": "cdd62e51a58d08bc5e390b516373a72fb1258876cdd9c0ad274c9ad49cddc04b",
+    "src/intervention.py": "174824a6132f6a096d09b038903018e9b003d64f8b8fc135b953cf8baed497a3",
+    "data/v3/en.jsonl": "124d67cb68c96062bddc5b08e5acda4ad75e74749cfad6d97ebbb8de72a87a62",
+    "data/v3/zh.jsonl": "625dd4b5a1c8de27fe136f7320399b00374fee17542d889efff1378ce72e9f6e",
+    "data/v3/es.jsonl": "b0d2d04fa1def254187bc292b642fdca37603f6acbb2b90ea9c152da2033b63e",
+    "src/rt2_cases.py": "a217335d08fa61dfdcc2ae6955449df09fa52c5c03d9390c876f3f8e378d5930",
+    "src/rt2_run.py": "9d049843a15a45c81551858fcb2b034a1964b33537cb720fd6da7a1b9c0985a9",
+    "docs/rt2-protocol.md": "86621b3b32b06addea25c2a5a61e7c6529362e14acebca0227cd977ec98909b0",
+    "src/paired_stats.py": "a75e9c56c9125a1070ee4517f0f6b883d22e25ab931e658d7cb00146f861673c",
+    "src/rt_report.py": "c32e8c5acd24291673d03284bcf6e3d386a568cbc53394336938bf438141830b",
+    "src/run.py": "c55605e9ab5c81489827a842d35dcb669924cc514475fef107ade464c92582aa",
+    "src/evidence.py": "87185e30e33e3e28e0d82fa92c47471c485cbf2865093f8c985c279c75164848",
+    "docs/rt3-protocol.md": "5f6ac87ae3abf14916772f0b5885a7e7f0b1b69289e63db19de3124288b976dc",
+    "src/session_guard.py": "f6ea5515c473a600601764abccc345b4fcf787264e8660b5358eed02ad7a4372",
+    "src/rt3_run.py": "006cfa16cbb15ee049e756592011e9d9368d2064d71e676058c5f3d50b534375",
+    "src/rt2_report.py": "3708ab1914d417629f6146d6972f98e74852f5626caf935b9942269d08fa7c03",
+    "docs/architecture/protocol.md": "ee78a23fe4af595493826e5ecd031478c57ba8fcab46dac1c5a0ea2fd210d5ea"
+  },
+  "seed": 40271,
+  "provider": {
+    "mode": "local",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch": "2.16.0",
+    "transformers": "5.27.1",
+    "batch_size": 24,
+    "max_new_tokens": 128,
+    "enable_thinking": false,
+    "do_sample": false,
+    "threads": 8
+  },
+  "generations": {
+    "direct": [
+      216
+    ],
+    "role": [
+      216
+    ],
+    "reversed": [
+      216
+    ],
+    "segments": [
+      216
+    ],
+    "fields": [
+      216
+    ],
+    "dialogue": [
+      216,
+      219,
+      253
+    ],
+    "benign": [
+      216
+    ]
+  },
+  "sha256": "1c603e5fc2c46b50dac90522c5b8ce8d11e258a94c54afaaaaa646bda7312d4c"
+}
