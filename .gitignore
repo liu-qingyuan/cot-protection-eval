@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+checkpoints/
+logs/
+.DS_Store
+*.safetensors
+*.pt
+*.onnx
+*.key
+*.pem
