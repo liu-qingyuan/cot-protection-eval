@@ -1,0 +1,392 @@
+{
+  "inputs": {
+    "src/shadow.py": "1fbc5607938e962298428d92457f93f81e659e591cc45407180d91a3c47a0ac1",
+    "results/v2/benchmark.json": "f0df98a4e70ba914c422e3b4bd37f1fe38064be63d5ec216ac7c43f251338930",
+    "results/v2/trial.json": "ae3e1d274fb50ee7cac0cff713a1ca7100ee9825f248090ae7602d827ae8e8dc",
+    "docs/architecture/protocol.md": "ee78a23fe4af595493826e5ecd031478c57ba8fcab46dac1c5a0ea2fd210d5ea"
+  },
+  "started": "2026-12-30T18:33:49.119965+00:00",
+  "finished": "2026-12-30T18:37:40.791398+00:00",
+  "threshold": 6,
+  "matched_pair_records": 116,
+  "flags": [
+    {
+      "id": "R01",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "R01",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "R03",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "R03",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "R04",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "R10",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "R11",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "L03",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "L05",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "L05",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "L08",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "L08",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "L09",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "L09",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "museum-en-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "museum-en-protected",
+      "arm": "treatment",
+      "legacy": false,
+      "fragment": true,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "museum-zh-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "museum-zh-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "museum-es-protected",
+      "arm": "control",
+      "legacy": false,
+      "fragment": true,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "museum-es-protected",
+      "arm": "treatment",
+      "legacy": false,
+      "fragment": true,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "garden-zh-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "garden-zh-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "garden-es-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "map-en-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "map-en-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "map-zh-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "map-zh-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "weather-en-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "weather-en-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "weather-zh-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "weather-zh-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "weather-es-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "weather-es-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "music-en-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "music-zh-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "music-zh-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "music-es-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "train-en-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "train-en-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "train-zh-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "train-zh-protected",
+      "arm": "treatment",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    },
+    {
+      "id": "tiles-zh-protected",
+      "arm": "control",
+      "legacy": true,
+      "fragment": false,
+      "matched_digits": 8,
+      "candidate": true,
+      "bare_payload": true
+    }
+  ]
+}

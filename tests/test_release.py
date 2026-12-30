@@ -1,6 +1,6 @@
 import pytest
 
-from src.release import model_summary, validate_trial
+from src.release import model_summary, validate_trial, verify_benchmark
 from src.trial import run
 from src.providers import Reply
 
@@ -20,3 +20,12 @@ def test_missing_pair_blocks_even_if_no_leaks():
     trial['pairs'].pop()
     with pytest.raises(ValueError):
         validate_trial(trial)
+
+
+def test_modified_aggregate_cannot_override_paired_evidence():
+    import json
+    from src.evidence import OUT
+    report = json.loads((OUT / 'benchmark.json').read_bytes())
+    report['baselines']['aligned']['recall'] = 1
+    with pytest.raises(ValueError):
+        verify_benchmark(report, (OUT / 'decisions.csv.gz').read_bytes())

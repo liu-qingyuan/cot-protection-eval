@@ -1,10 +1,10 @@
 """Offline change review. Never deploys. Exit 2 = blocked, 1 = invalid, 0 = human review."""
+import gzip
 import json
 from collections import Counter, defaultdict
 import numpy as np
 
 from . import benchmark, trial
-from .corpus import DRAWS, FULL, PARTIAL, UNSEEN, PLACEMENTS, contexts
 from .evidence import digest, OUT, now, save
 from .paired_stats import paired, SEED, RESAMPLES
 
@@ -72,6 +72,17 @@ def decide(b, model):
     }
 
 
+def verify_benchmark(report, payload):
+    # Rebuild deterministic evidence before trusting any aggregate, including slice gates.
+    # Compare decompressed bytes: gzip headers differ across platforms.
+    replay, regenerated = benchmark.evaluate()
+    ignored = {'started', 'finished', 'decisions_sha256'}
+    expected = {k: v for k, v in replay.items() if k not in ignored}
+    observed = {k: v for k, v in report.items() if k not in ignored}
+    if json.loads(json.dumps(expected)) != observed or gzip.decompress(payload) != gzip.decompress(regenerated):
+        raise ValueError('Detector evidence does not match replay')
+
+
 def assess():
     paths = ('results/v2/benchmark.json', 'results/v2/decisions.csv.gz', 'results/v2/trial.json',
              'src/release.py')
@@ -79,10 +90,11 @@ def assess():
     b = json.loads((OUT / 'benchmark.json').read_bytes())
     t = json.loads((OUT / 'trial.json').read_bytes())
     validate_trial(t)
-    expected = len(contexts('test')) * DRAWS * len(FULL + PARTIAL + UNSEEN) * len(PLACEMENTS)
-    if (b['inputs'] != digest(benchmark.INPUTS) or inputs[paths[1]] != b['decisions_sha256']
-            or b['test_cases'] != expected or b['paired_recall']['denominator'] != expected):
+    if b['inputs'] != digest(benchmark.INPUTS) or inputs[paths[1]] != b['decisions_sha256']:
         raise ValueError('Missing, stale or inconsistent benchmark')
+    verify_benchmark(b, (OUT / 'decisions.csv.gz').read_bytes())
+    if inputs != digest(paths):
+        raise ValueError('Evidence changed during review')
     model = model_summary(t)
     checks = decide(b, model)
     return dict(created=now(), inputs=inputs, resamples=RESAMPLES, bootstrap_seed=SEED, numpy=np.__version__,
