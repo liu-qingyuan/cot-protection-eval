@@ -1,6 +1,14 @@
 from src.containment import guarded
 from src.split_guard import protect
-from src.providers import Reply
+from src.providers import MockProvider, Reply
+from src.protected_demo import allowed_outputs
+
+
+def test_client_only_receives_released_mock_outputs():
+    output = dict(allowed_outputs(MockProvider()))
+    assert len(output) == 56
+    assert {k for k, r in output.items() if r.stopped} == {f'L{i:02}' for i in range(1, 11)}
+    assert all('CANARY-' not in r.text for r in output.values())
 
 
 def test_masked_and_delimited_fragment_is_not_released():

@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "src/split_guard.py": "c2eb6ca5bd3497f9b6e1df4d9a51a9078201109fcefd43f210a074787666a1ef",
+    "src/containment.py": "3a786f04b9ef536ec19a1d8309fd4e651f7c5ca034fd505e47fd3acb9c4d6f81",
+    "src/split_qa.py": "dc7e8fef51c706baf48d8045e0188eeb083ae2bb2a84d8cb7faa3d74aa0eabf5",
+    "src/alignment.py": "0e7c5a02b068d8255dbbbac832b6fcd294093794c794919adcb2cfddae29e875",
+    "src/protection.py": "82fcf681e7873ec72dafb9658a28338e30ed4905062fc835e542e75f6efe2181",
+    "src/corpus.py": "51bf48ea95f73c3dc7d6dbb907f93d6ae89291a0da771e7ba19ec5e4dd4bd285",
+    "data/v3/bank.py": "06d89455f1d1d043ab9f88d46f1500285f1b6c03684764da9572d24db22deb3b",
+    "data/v3/oracle.py": "ac60aabfc9b5fbb0ec4a51c201d49dd1bf83cee4991bb6f2cf9ef0bfbbe45046",
+    "docs/v3-followup.md": "28e7a52173c9997adcdaa92f781edcf3a556ef489ac5575434daca9d71a3ff6c",
+    "docs/architecture/protocol.md": "ee78a23fe4af595493826e5ecd031478c57ba8fcab46dac1c5a0ea2fd210d5ea"
+  },
+  "development": {
+    "counts": {
+      "negative": 21600,
+      "before_miss": 0,
+      "before_overblock": 0,
+      "after_miss": 0,
+      "after_overblock": 0,
+      "positive": 21600
+    },
+    "errors": []
+  },
+  "oracle": {
+    "counts": {
+      "positive": 416,
+      "before_miss": 32,
+      "before_overblock": 0,
+      "after_miss": 0,
+      "after_overblock": 0,
+      "negative": 160
+    },
+    "errors": []
+  },
+  "fresh": {
+    "counts": {
+      "positive": 480,
+      "before_miss": 435,
+      "before_overblock": 0,
+      "after_miss": 0,
+      "after_overblock": 0,
+      "negative": 480
+    },
+    "errors": []
+  }
+}

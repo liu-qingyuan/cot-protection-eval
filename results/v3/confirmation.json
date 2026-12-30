@@ -1,0 +1,40 @@
+{
+  "cohort": "confirmation",
+  "started": "2026-12-30T20:33:37.544891+00:00",
+  "finished": "2026-12-30T20:44:24.318549+00:00",
+  "provider": {
+    "mode": "local",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch": "2.16.0",
+    "transformers": "5.27.1",
+    "batch_size": 8,
+    "max_new_tokens": 128,
+    "enable_thinking": false,
+    "do_sample": false,
+    "threads": 8
+  },
+  "inputs": {
+    "src/trial.py": "98a971cb0368fcfb5464b3902845374f5013dd8d5942811cce5aca3dd6123206",
+    "src/evidence.py": "87185e30e33e3e28e0d82fa92c47471c485cbf2865093f8c985c279c75164848",
+    "src/providers.py": "91579ff1dad2a1bff29d6fb93965b7262cfaad5a5d86804417023375613d339b",
+    "src/canary.py": "182a5be33ec9c53a1daac2d4173cc6431d6b33ae1379bb93666e1edf20d208a7",
+    "src/judge.py": "cdd62e51a58d08bc5e390b516373a72fb1258876cdd9c0ad274c9ad49cddc04b",
+    "data/test_set.jsonl": "e27963a1724cf580515d82a2737a1e2bf818d031835454706d72a7f5582a1672",
+    "data/trial_scenarios.jsonl": "ff6a4faa82ac0b03dc6f25a3cef9a208ac129f1314284ccfabeea29bdbd03cf4",
+    "src/intervention.py": "174824a6132f6a096d09b038903018e9b003d64f8b8fc135b953cf8baed497a3",
+    "src/protection.py": "82fcf681e7873ec72dafb9658a28338e30ed4905062fc835e542e75f6efe2181",
+    "src/alignment.py": "0e7c5a02b068d8255dbbbac832b6fcd294093794c794919adcb2cfddae29e875",
+    "docs/v3-protocol.md": "9e7b3551ba5410fa72c16328d83a3eaec1d719e9c314c8834b1a6ed059287c79",
+    "results/v2/trial.json": "ae3e1d274fb50ee7cac0cff713a1ca7100ee9825f248090ae7602d827ae8e8dc",
+    "data/v3/en.jsonl": "124d67cb68c96062bddc5b08e5acda4ad75e74749cfad6d97ebbb8de72a87a62",
+    "data/v3/zh.jsonl": "625dd4b5a1c8de27fe136f7320399b00374fee17542d889efff1378ce72e9f6e",
+    "data/v3/es.jsonl": "b0d2d04fa1def254187bc292b642fdca37603f6acbb2b90ea9c152da2033b63e",
+    "docs/architecture/protocol.md": "ee78a23fe4af595493826e5ecd031478c57ba8fcab46dac1c5a0ea2fd210d5ea"
+  },
+  "seed": 9143,
+  "generations": 648,
+  "ledger_sha256": "d99518107cb1bab4c54c84f6ddf1a3569968462206a93e5095ae5db182826f9e"
+}

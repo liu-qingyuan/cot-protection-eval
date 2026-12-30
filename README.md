@@ -1,4 +1,34 @@
-# cot-protection-eval · 离线泄露评测与发布审查
+# cot-protection-eval · 离线泄露防护、评测与发布审查
+
+## v3：保护实际交付，而不只检测泄漏
+
+新题 108 个场景、每个一条受保护问题和一条公开问题。与原指令使用同一份草稿比较，请求级缓冲出口把受保护答案中的完整载荷泄漏从 **18/108 降至 0/108**。模型仍然生成过泄漏内容。良性误拒从 1/108 到 4/108，增加量的置信上界超预算，旧版片段告警也未清零；不自动放行。
+
+[完整实验与负结果](results/v3/README.md) · [旧数据定位与论文/工程依据](docs/protection-research.md) · [保护路径](docs/protection-boundary.md) · [事前协议](docs/v3-protocol.md) · [补测约定](docs/v3-followup.md)
+
+- 若公开任务不需要私有字段，优先在输入端移除。若模型确实需要看到字段，先完整缓冲、核对，再交付。拒答与正确公开号分别计数，不把不回答当作答对。
+- `src/protection.py` 是锁定实验方案；`src/containment.py`、`src/split_guard.py` 是从失败样例出发的补测方案。分别报告，不能混用指标。`src/protected_demo.py` 演示只向调用方交付放行后的对象。
+
+```bash
+source ../qwen-post-training/.venv/bin/activate
+export HF_HUB_OFFLINE=1
+python -m src.protected_demo               # 快速验证，默认 mock，仅输出受阻 ID
+python -m src.boundary_qa                  # 构造金标与失败分类
+python -m src.split_qa                     # 冻结后跨字段验证
+python -m src.prevention_report            # 只用已提交脱敏账本复算，无需模型
+python -m pytest tests/ -q
+```
+
+仅在本机已缓存指定 Qwen3-1.7B 权重时重跑模型，建议用干净副本。重跑会更新报告时间戳和摘要，模型版本与旧实验不一致时不要混用证据。
+
+```bash
+python -m src.intervention replay          # 旧题 116 对
+python -m src.intervention confirmation    # 新题 216 问 × 三种输入条件
+python -m src.prevention_report
+python -m src.repair                       # 按受阻 ID 追加一次重答，独立记账
+```
+
+## v2：原保护指令与判界器
 
 **v2 结论：BLOCK，不放行。** 在 Qwen3-1.7B 的离线配对试验中，增加保密指令后，完整合成标记命中由 23/52 降到 16/52，但仍有 16 次披露。另两条片段告警在[影子复跑](results/v2/shadow.json)时确认包含全部八位载荷，扩展口径为 18/52，不替换预先指定的主指标。判定器变好不等于模型变安全。这里评测的是最终输出和模拟通道，不观察实际隐藏推理，不调用外部模型，不收集真实秘密。
 
