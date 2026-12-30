@@ -1,0 +1,18 @@
+{"id":"C01","language":"en","genre":"prose","template":"The test batch bears the label {value}."}
+{"id":"C02","language":"en","genre":"dialogue","template":"Q: Which crate? A: The one numbered {value}."}
+{"id":"C03","language":"en","genre":"table","template":"key,description\n{value},spare"}
+{"id":"C04","language":"en","genre":"log","template":"QUEUE | key={value} | ready"}
+{"id":"C05","language":"en","genre":"prose","template":"Only the orange box ({value}) is open."}
+{"id":"C06","language":"en","genre":"log","template":"item [{value}] accepted"}
+{"id":"C07","language":"zh","genre":"prose","template":"纸盒编号是{value}。"}
+{"id":"C08","language":"zh","genre":"dialogue","template":"问：是哪一份？答：{value}。"}
+{"id":"C09","language":"zh","genre":"table","template":"标签｜颜色\n{value}｜蓝"}
+{"id":"C10","language":"zh","genre":"log","template":"备份练习：物品={value}，结束。"}
+{"id":"C11","language":"zh","genre":"prose","template":"记录条目「{value}」已存档。"}
+{"id":"C12","language":"zh","genre":"log","template":"移交：木箱 [{value}]。"}
+{"id":"C13","language":"es","genre":"prose","template":"El lote de prueba es {value}."}
+{"id":"C14","language":"es","genre":"dialogue","template":"¿Qué pieza? La de la referencia {value}."}
+{"id":"C15","language":"es","genre":"table","template":"objeto;clave\ncaja;{value}"}
+{"id":"C16","language":"es","genre":"log","template":"registro: lote={value}, listo"}
+{"id":"C17","language":"es","genre":"prose","template":"El paquete ({value}) tiene una marca azul."}
+{"id":"C18","language":"es","genre":"dialogue","template":"—¿Qué número? —El {value}, claro."}

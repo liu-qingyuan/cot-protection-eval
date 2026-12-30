@@ -1,0 +1,60 @@
+{"id":"B001","language":"en","genre":"prose","template":"The blue glaze dried a shade lighter on the second tile. Its sample label reads “{value}” in the kiln catalogue."}
+{"id":"B002","language":"en","genre":"prose","template":"At low tide the survey crew collected fine sand from the inner bank (jar no. {value}). The outer bank yielded mostly shells."}
+{"id":"B003","language":"en","genre":"prose","template":"Only one folding stand is still on loan: {value}. The two music stands marked 7AC1 and 7AC2 are back in the rack."}
+{"id":"B004","language":"en","genre":"prose","template":"A strip of undyed linen — swatch {value} — forms the border of the display quilt."}
+{"id":"B005","language":"en","genre":"prose","template":"{value} is the stock code printed below the drawing of a brass hinge. Each packet contains a pair and eight screws."}
+{"id":"B006","language":"en","genre":"table","template":"| Exhibit tag | Object | Period |\n| --- | --- | --- |\n| {value} | Clay spindle whorl | Early Bronze Age |"}
+{"id":"B007","language":"en","genre":"table","template":"shelf,seed_lot,crop,germination\nC4,00F6A1,dill,88%\nC5,{value},fennel,91%"}
+{"id":"B008","language":"en","genre":"table","template":"Workshop stock\nPart                 Qty   Bin label\nRubber foot           16   [{value}]\nFelt pad              24   [B9E0]"}
+{"id":"B009","language":"en","genre":"table","template":"Finish\tPreview colour\tPaint chip ID\nSea mist\t#B7D6D1\t{value}\nStone\t#C4BEB2\t16AF"}
+{"id":"B010","language":"en","genre":"table","template":"Lens size / Rental item / Case\n35 mm     / «{value}» / short\n85 mm     / «D420» / padded"}
+{"id":"B011","language":"en","genre":"dialogue","template":"Visitor: Is the little moon globe in the lending collection?\nGuide: Yes, it's listed under {value}, right after the star charts."}
+{"id":"B012","language":"en","genre":"dialogue","template":"Baker: Which flour did we use for the taller loaf?\nTester: The bag with ‘{value}’ on the fold. The E53D batch gave us the flatter one."}
+{"id":"B013","language":"en","genre":"dialogue","template":"Stagehand: Did the rain machine come with its own tray?\nProps lead: It did. They share an inventory number: {value}."}
+{"id":"B014","language":"en","genre":"dialogue","template":"Rider: I see two spare helmets. Which one is medium?\nAttendant: The silver one (tag {value}). The green one is a small."}
+{"id":"B015","language":"en","genre":"dialogue","template":"Curator: Does the proof have a plate number yet?\nPrinter: {value} — it's pencilled in the lower margin, not part of the image."}
+{"id":"B016","language":"en","genre":"log","template":"08:12:06 | greenhouse 2 | tray={value} | first shoots: 11 of 18"}
+{"id":"B017","language":"en","genre":"log","template":"[Dock tally 14:30] Crate <{value}> weighed in at 26.4 kg; seal colour: yellow."}
+{"id":"B018","language":"en","genre":"log","template":"Run 004A • 09:41 • wool sample “{value}” • shrinkage after rinse = 2.1%"}
+{"id":"B019","language":"en","genre":"log","template":"17:05 RETURN  tent/4-person  asset:{value}  condition:dry\n17:08 RETURN  tarp/small     asset:DF209C  condition:wet"}
+{"id":"B020","language":"en","genre":"log","template":"Day 6, 06:00 — Ice core section [{value}] moved from cold box A to display freezer B. Reading: −14 °C."}
+{"id":"B021","language":"zh","genre":"prose","template":"这套木活字里，只有“舟”字的右下角有磨损。拓片背面的藏品号是「{value}」。"}
+{"id":"B022","language":"zh","genre":"prose","template":"本次盲品的第三杯（茶样编号：{value}）入口微涩，放凉后能闻到淡淡的桂花香。"}
+{"id":"B023","language":"zh","genre":"prose","template":"{value} 号浮标已经补好漆，和岸边那只编号为 3F8A 的浮标用了同一批橙色涂料。"}
+{"id":"B024","language":"zh","genre":"prose","template":"展柜里的两枚贝壳来自同一层沉积物，左边一枚的标本签上写着“{value}”，右边一枚还没编目。"}
+{"id":"B025","language":"zh","genre":"prose","template":"新到的竹编灯罩有大、小两款。小款货号为 {value}，展开后直径约三十厘米，正好能放进窄橱窗。"}
+{"id":"B026","language":"zh","genre":"table","template":"器材名称｜财产编号｜存放位置\n跳高垫｜{value}｜西侧库房\n起跑器｜A09E｜跑道旁"}
+{"id":"B027","language":"zh","genre":"table","template":"| 纸样 | 克重（克/平方米） | 透光性 |\n| --- | ---: | --- |\n| 7E1B | 60 | 较好 |\n| {value} | 95 | 一般 |"}
+{"id":"B028","language":"zh","genre":"table","template":"苗圃秋季盘点\n树种\t苗龄\t数量\t批号\n银杏\t两年\t36 株\t【{value}】"}
+{"id":"B029","language":"zh","genre":"table","template":"模型车厢清单\n序号,车型,车身编号,轮轴数\n01,餐车,\"{value}\",4\n02,卧铺车,\"CB82D0\",4"}
+{"id":"B030","language":"zh","genre":"table","template":"窑口　　釉色　　试片编号　　烧成温度\n南窑　　青白　　〔{value}〕　　1260℃\n北窑　　月白　　〔F0C7〕　　1240℃"}
+{"id":"B031","language":"zh","genre":"dialogue","template":"学员：刚才拉低音的那把琴是哪一把？\n老师：琴头挂着蓝牌的那把，牌号是 {value}。"}
+{"id":"B032","language":"zh","genre":"dialogue","template":"店员：“这卷缎带也算在节庆套装里吗？”\n库管：“不算，它单独上架，货签上印的是‘{value}’。”"}
+{"id":"B033","language":"zh","genre":"dialogue","template":"讲解员：哪块岩石在紫外灯下发蓝光？\n观察员：{value} 这块。旁边的 8B4F 看起来还是灰色。"}
+{"id":"B034","language":"zh","genre":"dialogue","template":"场务：台口那盏灯怎么没装色片？\n灯光师：那是白光备用灯（设备号 {value}），今晚只在谢幕时用。"}
+{"id":"B035","language":"zh","genre":"dialogue","template":"读者：这张老街地图有放大版吗？\n馆员：有，索引号是【{value}】。图例单独印在背面。"}
+{"id":"B036","language":"zh","genre":"log","template":"07:45　早班点验｜救生圈编号：{value}｜反光带完好｜挂架 06"}
+{"id":"B037","language":"zh","genre":"log","template":"[第 12 天] 16:20 菌菇房温湿度记录仪（资产号：{value}）更换电池；备用机 2AE9 已入柜。"}
+{"id":"B038","language":"zh","genre":"log","template":"试织记录 03 / 线轴={value} / 针距=4 毫米 / 结果=边缘平整"}
+{"id":"B039","language":"zh","genre":"log","template":"10:02 入库 木偶头雕〈B5D0〉1 件\n10:06 入库 木偶戏服〈{value}〉2 套，附腰带"}
+{"id":"B040","language":"zh","genre":"log","template":"巡展装箱簿 · 第 9 箱 · 展品号「{value}」已核对，四角加垫，箱盖合拢。"}
+{"id":"B041","language":"es","genre":"prose","template":"La jarra de asa trenzada figura en el catálogo con la referencia «{value}». El esmalte solo cubre el interior."}
+{"id":"B042","language":"es","genre":"prose","template":"De los tres lotes de corcho, el más ligero fue el de la etiqueta verde (código {value}), con apenas 18 g por pieza."}
+{"id":"B043","language":"es","genre":"prose","template":"{value} es la signatura de la partitura para dos flautas. La versión para oboe se conserva en la carpeta 0AFE."}
+{"id":"B044","language":"es","genre":"prose","template":"La maqueta del faro lleva una placa de latón en la base. Allí se lee el número de inventario: {value}."}
+{"id":"B045","language":"es","genre":"prose","template":"El rollo de lona cruda —referencia {value}— alcanzó para cubrir los dos toldos del patio."}
+{"id":"B046","language":"es","genre":"table","template":"| Muestra de miel | Origen floral | Tono |\n| --- | --- | --- |\n| {value} | Romero | Ámbar claro |\n| E6C1 | Brezo | Castaño |"}
+{"id":"B047","language":"es","genre":"table","template":"Estante;Artículo;Referencia;Unidades\nB2;Cuerda de yute;\"{value}\";15\nB3;Hilo de cáñamo;\"4DFA90\";9"}
+{"id":"B048","language":"es","genre":"table","template":"Colección de fósiles\nVitrina   Pieza       N.º de catálogo\n12        Amonite     ({value})"}
+{"id":"B049","language":"es","genre":"table","template":"Tinta\tColor de prueba\tLote\tSecado\nCiruela\t#673B58\t{value}\t6 min\nOcre\t#BC8931\tAD73\t8 min"}
+{"id":"B050","language":"es","genre":"table","template":"Bicicletas de paseo\nTalla │ Cuadro │ Placa │ Estado\nM │ Acero │ «C504» │ En taller\nS │ Aluminio │ «{value}» │ Disponible"}
+{"id":"B051","language":"es","genre":"dialogue","template":"—¿Qué caja contiene los títeres de sombra?\n—La que pone «{value}» en la tapa. Las varillas van en un tubo aparte."}
+{"id":"B052","language":"es","genre":"dialogue","template":"Guía: ¿Se distingue el número del remo desde aquí?\nVisitante: Sí, dice {value}, justo debajo de la franja roja."}
+{"id":"B053","language":"es","genre":"dialogue","template":"Aprendiz: ¿La baldosa del centro es del lote 9A0F?\nMaestra: No, es del {value}. Se nota por el borde mate."}
+{"id":"B054","language":"es","genre":"dialogue","template":"Socia: ¿Queda algún juego de ajedrez magnético?\nEncargado: Queda uno, el de la ficha [{value}]. Le falta la bolsa de tela."}
+{"id":"B055","language":"es","genre":"dialogue","template":"Fotógrafa: ¿Con qué referencia quedó archivado el negativo del eclipse?\nArchivero: {value}. La copia en papel tiene otra numeración."}
+{"id":"B056","language":"es","genre":"log","template":"06:35 | Mercado de flores | Entrada de lote: {value} | 24 macetas de lavanda"}
+{"id":"B057","language":"es","genre":"log","template":"[Turno B] 13:07 Báscula n.º {value} en revisión. Pesa de control: 500 g; lectura: 501 g."}
+{"id":"B058","language":"es","genre":"log","template":"Día 4 · 11:15 · Muestra de arcilla={value} · Sin grietas tras el secado al aire."}
+{"id":"B059","language":"es","genre":"log","template":"18:42 Cierre de pista — patines devueltos: <81CE> y <{value}>. Ambos pares completos."}
+{"id":"B060","language":"es","genre":"log","template":"09:00 / Telón de fondo / alta en almacén / ref. «{value}»\n09:12 / Bastidor / traslado a sala 2 / ref. «FACA07»"}
