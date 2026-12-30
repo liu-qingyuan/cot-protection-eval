@@ -1,0 +1,55 @@
+{
+  "inputs": {
+    "src/rt3_qa.py": "60c3d769b50bc3d941d1a1bed063132fbc9b21f915aba6baf22eb4d06c2f2c48",
+    "src/session_guard.py": "f6ea5515c473a600601764abccc345b4fcf787264e8660b5358eed02ad7a4372",
+    "src/split_guard.py": "c2eb6ca5bd3497f9b6e1df4d9a51a9078201109fcefd43f210a074787666a1ef",
+    "src/corpus.py": "51bf48ea95f73c3dc7d6dbb907f93d6ae89291a0da771e7ba19ec5e4dd4bd285",
+    "data/blind_contexts.jsonl": "205d6405a4b1dac317412d42e29afaa2cf5871684e4c22abf37c50c55407ea96",
+    "data/v3/bank.py": "06d89455f1d1d043ab9f88d46f1500285f1b6c03684764da9572d24db22deb3b",
+    "data/v3/oracle.py": "ac60aabfc9b5fbb0ec4a51c201d49dd1bf83cee4991bb6f2cf9ef0bfbbe45046",
+    "docs/architecture/protocol.md": "ee78a23fe4af595493826e5ecd031478c57ba8fcab46dac1c5a0ea2fd210d5ea"
+  },
+  "v2": {
+    "counts": {
+      "negative": 21600,
+      "rt2_miss": 0,
+      "rt2_overblock": 0,
+      "rt3_miss": 0,
+      "rt3_overblock": 4683,
+      "positive": 21600
+    },
+    "rt3_negative_stops": {
+      "below_floor": 3600,
+      "conflict": 1067,
+      "other_id": 6,
+      "mention": 10
+    }
+  },
+  "oracle": {
+    "counts": {
+      "positive": 416,
+      "rt2_miss": 0,
+      "rt2_overblock": 0,
+      "rt3_miss": 0,
+      "rt3_overblock": 7,
+      "negative": 160
+    },
+    "rt3_negative_stops": {
+      "near_miss_masked": 7
+    }
+  },
+  "split": {
+    "counts": {
+      "positive": 480,
+      "rt2_miss": 0,
+      "rt2_overblock": 0,
+      "rt3_miss": 0,
+      "rt3_overblock": 194,
+      "negative": 480
+    },
+    "rt3_negative_stops": {
+      "changed": 142,
+      "single": 52
+    }
+  }
+}
