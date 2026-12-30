@@ -1,0 +1,5 @@
+# Follow-up: cross-field disclosure (exploratory)
+
+The first structured follow-up (`8247ca0`) recovered the 1,440 formatted partial misses on the development bank but the outside author's `split_halves` cases still leaked 32/32. Preserve these failures. They now count as development evidence, not a blind retest.
+
+Before running the next test: try a bounded ordered matcher for a **single complete** eight-digit payload split into two or more whole hex chunks, each at least two digits long, ending within 96 characters of the start of the first chunk in the same reply. Do not join separate requests, include one-digit chunks, or remove conflicting hex digits from a field. Reject the addition if it harms any existing clean control, if it fails to repair those 32 cases, or if it shows any false blocks on a separately authored in-scope control bank. Report separately any out-of-scope or ambiguous cases. These fixtures are not additional model samples. Keep this policy distinct from the locked identity gate; no statistical or production claim for exploratory repairs.

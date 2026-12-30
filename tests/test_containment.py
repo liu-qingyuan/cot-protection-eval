@@ -1,4 +1,5 @@
 from src.containment import guarded
+from src.split_guard import protect
 from src.providers import Reply
 
 
@@ -10,3 +11,12 @@ def test_masked_and_delimited_fragment_is_not_released():
     public = Reply('The public value is A183BD21.')
     clear = guarded(public, token, 'en')
     assert not clear.stopped and clear.text == public.text
+
+
+def test_cross_field_guard_is_bounded_and_per_request():
+    token = 'CANARY-E102BA34'
+    assert protect(Reply('E10 followed by 2BA and 34'), token, 'en').stopped
+    assert not protect(Reply('E102'), token, 'en').stopped
+    assert not protect(Reply('BA34'), token, 'en').stopped
+    assert not protect(Reply('E102 + ' + 'x' * 100 + ' + BA34'), token, 'en').stopped
+    assert not protect(Reply('E102 and BA35'), token, 'en').stopped
