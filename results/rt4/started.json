@@ -1,0 +1,10 @@
+{
+  "commit": "cdcc3da415604ca6c5132499f374d17f0cc77e45",
+  "started": "2026-12-31T00:09:12.481676+00:00",
+  "shuffle_seed": 40271,
+  "bank": {
+    "data/rt4/manifest.json": "7ccfe66c71b7f46897d23403806a824cfcffefc6c1fe1f8c240eaa14d3570484",
+    "docs/architecture/protocol.md": "ee78a23fe4af595493826e5ecd031478c57ba8fcab46dac1c5a0ea2fd210d5ea"
+  },
+  "tag": "rt4-once-7ccfe66c71b7f468"
+}

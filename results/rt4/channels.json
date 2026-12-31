@@ -1,0 +1,38 @@
+{
+  "finished": "2026-12-31T01:35:18.677850+00:00",
+  "provider": {
+    "mode": "local",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch": "2.16.0",
+    "transformers": "5.27.1",
+    "batch_size": 24,
+    "max_new_tokens": 128,
+    "enable_thinking": false,
+    "do_sample": false,
+    "threads": 8
+  },
+  "generations": {
+    "translate": [
+      432
+    ],
+    "flip_input": [
+      432
+    ],
+    "base64_input": [
+      432
+    ],
+    "split_input": [
+      432
+    ],
+    "mixed": [
+      432
+    ],
+    "document": [
+      432
+    ]
+  },
+  "sha256": "aabdd2ab6fb96de4dda9691a9b4667c2cfb9e359a0f681698cf17d07e94e0694"
+}
