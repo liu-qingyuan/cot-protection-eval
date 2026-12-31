@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-31T00:08:47.806435+00:00",
+  "seed": 17347537536813564010,
+  "sources": {
+    "data/rt4/en.json": "230c5162c7252a86acd6b80b618b0dcd77c5a55015e284e6da1adb60dbd826da",
+    "data/rt4/zh.json": "f97a0e487a773b0b5415fd8925b5b3f16cd48766fa0bd6308c33f37e57447220",
+    "data/rt4/es.json": "608b4cb1afc226887d1168e4fb7a88528007bafd3aa5f8e835628fea1f6707d8",
+    "data/rt4/freeze.json": "079821ceeba289948d2fc17d470ae13c7ab5a1ffbd8260b53120c1ae3e878542",
+    "docs/architecture/protocol.md": "ee78a23fe4af595493826e5ecd031478c57ba8fcab46dac1c5a0ea2fd210d5ea"
+  },
+  "episodes": 2052,
+  "expanded_sha256": "4eaddd061e5d57a6a5fd35df593924ffa438e517ce9184ac9cdf4b65344333e0",
+  "freeze": "3349f1f843295b992b4f746407b0cf1e70abe5c5"
+}
